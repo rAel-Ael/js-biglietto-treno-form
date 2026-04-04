@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="personal-info p-4">
+        <h2 class="text-light">CALCOLA IL PREZZO DEL BIGLIETTO</h2>
+        <div class="card-form">
+            <div class="row g-2">
+                <div class="col-md">
+                    <div class="form">
+                        <label for="floatingInputGrid">Nome e Cogliome</label>
+                        <input type="email" class="form-control" id="floatingInputGrid" placeholder="nome x e cognome x"
+                            value="name surname">
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="form">
+                        <div class="form">
+                            <label for="floatingSelectGrid">Km da percorrere</label>
+                            <input type="email" class="form-control" id="floatingInputGrid" placeholder="example km "
+                                value="[n] km">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="form">
+                        <label for="floatingSelectGrid">Fascia eta'</label>
+                        <select class="form-select" id="floatingSelectGrid">
+                            <option selected>select age</option>
+                            <option value="1">maggiorenne</option>
+                            <option value="2">minorenne</option>
+                            <option value="3">under 60</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="group-button p-4"> 
+                <button type="button" class="btn btn-secondary btn-sm">Genera</button>
+                <button type="button" class="btn btn-secondary btn-sm">Annulla</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="biglietto-gen p-4">
+        <h2 class="text-light">IL TUO BIGLIETTO</h2>
+        <div class="card-table">
+            <table class="table table-borderless">
+                <thead>
+                    <tr>
+                        <th scope="col">Offerta</th>
+                        <th scope="col">Carrozza</th>
+                        <th scope="col">Codice CP</th>
+                        <th scope="col">Costo biglietto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>Biglietto Standard</td>
+                        <td>5</td>
+                        <td>92911</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+body {
+    width: 90vw;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: black;
+}
+
+.personal-info {
+    background-color: rgb(190, 34, 86);
+}
+
+.biglietto-gen {
+    background-color: rgb(190, 34, 86);
+
+
+}
+.card-form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 6px;;
+}
